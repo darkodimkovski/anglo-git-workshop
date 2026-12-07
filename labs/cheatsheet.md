@@ -1,5 +1,6 @@
 # Cheat sheet
-
+#Darko
+#Werner
 ## Everyday commands
 
 | I want to… | Command |
